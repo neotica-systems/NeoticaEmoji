@@ -21,6 +21,14 @@ Official dual-mode **Color + Monochrome Emoji 18.0** font and picker catalog for
 
 ---
 
+## Integrating into a Custom ROM
+
+Want to ship NeoticaEmoji (color + monochrome emoji, flags, skin tones, ZWJ) and FH-LTR in your
+own AOSP-based ROM? See **[INTEGRATION.md](INTEGRATION.md)** for the step-by-step porting guide,
+per-Android-version requirements, NeoticaOS reference patches, and licensing notes.
+
+---
+
 ## Building Locally
 
 Requires Python 3 with `fonttools` and `Pillow`:
