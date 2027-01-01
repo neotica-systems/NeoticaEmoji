@@ -207,7 +207,7 @@ properties are the functional ones.
 | `NeoticaEmoji.ttf` monochrome outlines | CC BY-SA 4.0 (derived from OpenMoji) — `LICENSES/CC-BY-SA-4.0-OpenMoji.txt` | Attribution + share-alike for adapted outlines; ship license text. |
 | NeoticaEmoji build scripts | Apache-2.0 | Keep notices. |
 | NeoticaUI fonts | OFL 1.1 + OpenMoji CC BY-SA 4.0 (`NeoticaUI/fonts/OFL.txt`, `LICENSE-OpenMoji.txt`) | Same as above. |
-| `fh-ltr` | No explicit license file in the repo at time of writing | Contact the maintainers for licensing terms before shipping in a third-party ROM. |
+| `fh-ltr` (spec, SVG glyphs, build script, `FHLTR-Regular.ttf`) | GPL-2.0-only — `fh-ltr/LICENSE` | Keep the license notice and provide corresponding source (linking to the public repo is sufficient if unmodified); publish modified fh-ltr sources under GPL-2.0-only. |
 
 Keep attribution and license files in your source tree and/or ROM notices screen. Pin font
 versions and SHA-256 hashes like `NeoticaOS/targets/*/target.env`.
